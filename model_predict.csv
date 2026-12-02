@@ -1,0 +1,7 @@
+game_id,season,season_idx,week,date,season_type,opponent,opp_conference,opp_class,site,location,site_corrected,conference_game,is_sec_title,is_bowl,opp_prior_sp,opp_prior_off,opp_prior_def,opp_sp_age,opp_sp_imputed,fla_prior_sp,fla_pregame_elo,opp_pregame_elo,opp_talent,fla_talent,vegas_fla_margin,over_under,has_line
+401856724,2026,34,7,2026-10-17,regular,Texas,SEC,fbs,-1,away,0,1,0,0,16.2,5.741911764705883,8.559558823529414,1.0,0,3.5,1619.0,1914.0,985.17,891.07,-10.5,52.75,1
+401856734,2026,34,9,2026-10-31,regular,Georgia,SEC,fbs,0,neutral,0,1,0,0,24.1,9.841911764705884,11.659558823529412,1.0,0,3.5,1619.0,2053.0,1003.67,891.07,-12.5,53.5,1
+401856739,2026,34,10,2026-11-07,regular,Oklahoma,SEC,fbs,1,home,0,1,0,0,18.3,2.9419117647058854,13.559558823529413,1.0,0,3.5,1619.0,1747.0,851.14,891.07,,,0
+401856884,2026,34,11,2026-11-14,regular,Kentucky,SEC,fbs,-1,away,0,1,0,0,1.8,-1.658088235294116,2.7595588235294137,1.0,0,3.5,1619.0,1568.0,786.65,891.07,,,0
+401856748,2026,34,12,2026-11-21,regular,Vanderbilt,SEC,fbs,1,home,0,1,0,0,20.3,12.741911764705883,5.059558823529414,1.0,0,3.5,1619.0,1610.0,727.39,891.07,,,0
+401856759,2026,34,13,2026-11-27,regular,Florida State,ACC,fbs,-1,away,0,0,0,0,7.2,2.1419117647058847,5.259558823529414,1.0,0,3.5,1619.0,1598.0,800.2,891.07,4.5,52.5,1
